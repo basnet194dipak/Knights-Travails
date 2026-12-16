@@ -96,7 +96,7 @@ function BFS(src, dst)
             }
 
             // if parent is the target then break out of for loop
-            if (parent == dst)
+            if (parent[0] === dst[0] && parent[1] === dst[1])
             {
                 break
             }
